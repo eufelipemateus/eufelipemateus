@@ -5,7 +5,6 @@
 [![Mundo Azul](https://img.shields.io/badge/mundoazul.social-1F6DAD?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiPjxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIGZpbGw9IiMxRjZEQUQiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMzgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iNTEyIiBjeT0iNTEyIiByPSIyNzQiLz48cGF0aCBkPSJNNTEyIDIzOEMzNjAgMzYwIDM2MCA2NjQgNTEyIDc4Nk01MTIgMjM4QzY2NCAzNjAgNjY0IDY2NCA1MTIgNzg2TTI1MiA0MzhINzcyTTI1MiA1ODZINzcyIi8%2BPC9nPjxwYXRoIGQ9Ik0zMDEgNjU1UTQwMCA1NTIgNTEyIDY0NlE2MjQgNzQxIDcyMyA2MzUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0RCRUFGRSIgc3Ryb2tlLXdpZHRoPSI0NiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8%2BPC9zdmc%2B)](https://mundoazul.social/c/eufelipemateus)
 [<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />](https://www.instagram.com/eufelipemateus)
 [<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />](https://www.facebook.com/eufelipemateus)
-[<img src="https://img.shields.io/badge/Telegram-26A6E1?style=for-the-badge&logo=telegram&logoColor=white" />](https://t.me/eufelipemateus)
 [<img src="https://img.shields.io/badge/Pixelfed-000000?style=for-the-badge&logo=pixelfed&logoColor=white" />](https://pixelfed.com.br/eufelipemateus)
 
 ## 👨‍💻 Sobre Mim
